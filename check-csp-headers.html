@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSP Header Checker</title>
+    <style>
+        body { font-family: monospace; padding: 20px; background: #f5f5f5; }
+        .result { background: white; padding: 15px; margin: 10px 0; border-radius: 5px; border-left: 4px solid #007bff; }
+        .error { border-left-color: #dc3545; }
+        .success { border-left-color: #28a745; }
+        pre { background: #f8f9fa; padding: 10px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>CSP & Response Header Checker</h1>
+    
+    <div id="results"></div>
+
+    <script>
+        const resultsDiv = document.getElementById('results');
+
+        async function checkHeaders() {
+            const endpoints = [
+                'http://localhost:4091/',
+                'http://localhost:4090/api/v1/auth/login'
+            ];
+
+            for (const url of endpoints) {
+                try {
+                    const response = await fetch(url, { method: 'OPTIONS' });
+                    
+                    const headers = {};
+                    response.headers.forEach((value, key) => {
+                        headers[key] = value;
+                    });
+
+                    const html = `
+                        <div class="result ${Object.keys(headers).length > 0 ? 'success' : 'error'}">
+                            <h3>${url}</h3>
+                            <h4>Response Headers:</h4>
+                            <pre>${JSON.stringify(headers, null, 2)}</pre>
+                            
+                            <h4>CSP Headers Found:</h4>
+                            ${
+                                headers['content-security-policy'] 
+                                    ? `<pre style="background: #ffe6e6;">${headers['content-security-policy']}</pre>` 
+                                    : '<p style="color: #28a745;">✓ No CSP header set</p>'
+                            }
+                            
+                            ${
+                                headers['content-security-policy-report-only'] 
+                                    ? `<p><strong>CSP Report-Only:</strong></p><pre>${headers['content-security-policy-report-only']}</pre>` 
+                                    : ''
+                            }
+                        </div>
+                    `;
+                    resultsDiv.innerHTML += html;
+                } catch (err) {
+                    resultsDiv.innerHTML += `
+                        <div class="result error">
+                            <h3>${url}</h3>
+                            <p>Error: ${err.message}</p>
+                        </div>
+                    `;
+                }
+            }
+        }
+
+        // Check page's own CSP
+        const cspMeta = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
+        if (cspMeta) {
+            resultsDiv.innerHTML += `
+                <div class="result error">
+                    <h3>Current Page CSP Meta Tag:</h3>
+                    <pre>${cspMeta.getAttribute('content')}</pre>
+                </div>
+            `;
+        }
+
+        checkHeaders();
+    </script>
+</body>
+</html>

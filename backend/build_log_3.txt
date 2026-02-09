@@ -1,0 +1,20 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.placementos:placement-os-backend >----------------
+[INFO] Building Placement OS Backend 2.1.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ placement-os-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ placement-os-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 160 source files with javac [debug release 21] to target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  25.665 s
+[INFO] Finished at: 2026-02-07T09:59:02+05:30
+[INFO] ------------------------------------------------------------------------

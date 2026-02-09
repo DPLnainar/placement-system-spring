@@ -1,0 +1,409 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.placementos:placement-os-backend >----------------
+[INFO] Building Placement OS Backend 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ placement-os-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ placement-os-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 119 source files with javac [debug release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[26,26] cannot find symbol
+  symbol:   class Logger
+  location: class com.placementos.service.AdminService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/IUserService.java:[67,10] method countUsersByRole(com.placementos.domain.entity.enums.UserRole) is already defined in interface com.placementos.service.IUserService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[4,31] cannot find symbol
+  symbol:   class ReportService
+  location: package com.placementos.service
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[29,19] cannot find symbol
+  symbol:   class ReportService
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[104,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[106,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[108,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[110,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[112,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[26,39] cannot find symbol
+  symbol:   variable LoggerFactory
+  location: class com.placementos.service.AdminService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[49,64] cannot find symbol
+  symbol:   variable PLACED
+  location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[145,64] cannot find symbol
+  symbol:   variable PLACED
+  location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[149,64] cannot find symbol
+  symbol:   variable PENDING
+  location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[40,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[63,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[67,17] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[72,17] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[74,17] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[78,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/SuperAdminController.java:[93,58] 'void' type not allowed here
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AuthenticationService.java:[130,79] cannot find symbol
+  symbol:   method getRefreshToken()
+  location: variable request of type com.placementos.api.dto.RefreshTokenRequestDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[214,12] cannot find symbol
+  symbol:   method setTotalStudents(long)
+  location: variable dto of type com.placementos.api.dto.DepartmentDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[237,29] cannot find symbol
+  symbol:   method builder()
+  location: class com.placementos.api.dto.DepartmentDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[50,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[65,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[78,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[91,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[104,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[124,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[148,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[157,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[172,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[181,13] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[67,50] cannot find symbol
+  symbol:   method getStatus()
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[68,20] cannot find symbol
+  symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[71,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[85,20] cannot find symbol
+  symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[86,20] cannot find symbol
+  symbol:   method setRejectionReason(java.lang.String)
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[89,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[106,20] cannot find symbol
+  symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[110,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[112,33] cannot find symbol
+  symbol:   method getJob()
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[113,37] cannot find symbol
+  symbol:   method getStudent()
+  location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[124,9] cannot find symbol
+  symbol:   variable log
+  location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[156,35] cannot find symbol
+  symbol:   method getStudent()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[156,77] cannot find symbol
+  symbol:   method getStudent()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[151,24] cannot find symbol
+  symbol:   method builder()
+  location: class com.placementos.api.dto.OfferDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[152,26] cannot find symbol
+  symbol:   method getId()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[153,37] cannot find symbol
+  symbol:   method getApplication()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[154,29] cannot find symbol
+  symbol:   method getJob()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[155,33] cannot find symbol
+  symbol:   method getStudent()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[157,36] cannot find symbol
+  symbol:   method getStudent()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[158,32] cannot find symbol
+  symbol:   method getJob()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[159,35] cannot find symbol
+  symbol:   method getJob()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[159,73] cannot find symbol
+  symbol:   method getJob()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[160,27] cannot find symbol
+  symbol:   method getCtc()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[161,34] cannot find symbol
+  symbol:   method getBaseSalary()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[162,29] cannot find symbol
+  symbol:   method getBonus()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[163,33] cannot find symbol
+  symbol:   method getOfferDate()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[164,34] cannot find symbol
+  symbol:   method getExpiryDate()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[165,30] cannot find symbol
+  symbol:   method getStatus()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[166,40] cannot find symbol
+  symbol:   method getOfferLetterS3Url()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[167,33] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[168,33] cannot find symbol
+  symbol:   method getUpdatedAt()
+  location: variable offer of type com.placementos.domain.entity.Offer
+[INFO] 64 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.603 s
+[INFO] Finished at: 2026-02-02T17:14:38+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project placement-os-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[26,26] cannot find symbol
+[ERROR]   symbol:   class Logger
+[ERROR]   location: class com.placementos.service.AdminService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/IUserService.java:[67,10] method countUsersByRole(com.placementos.domain.entity.enums.UserRole) is already defined in interface com.placementos.service.IUserService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[4,31] cannot find symbol
+[ERROR]   symbol:   class ReportService
+[ERROR]   location: package com.placementos.service
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[29,19] cannot find symbol
+[ERROR]   symbol:   class ReportService
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[104,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[106,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[108,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[110,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/JwtTokenProvider.java:[112,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.security.JwtTokenProvider
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[26,39] cannot find symbol
+[ERROR]   symbol:   variable LoggerFactory
+[ERROR]   location: class com.placementos.service.AdminService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[49,64] cannot find symbol
+[ERROR]   symbol:   variable PLACED
+[ERROR]   location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[145,64] cannot find symbol
+[ERROR]   symbol:   variable PLACED
+[ERROR]   location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[149,64] cannot find symbol
+[ERROR]   symbol:   variable PENDING
+[ERROR]   location: class com.placementos.domain.entity.ApplicationStatus
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[40,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[63,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[67,17] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[72,17] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[74,17] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/config/DataInitializer.java:[78,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.config.DataInitializer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/SuperAdminController.java:[93,58] 'void' type not allowed here
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AuthenticationService.java:[130,79] cannot find symbol
+[ERROR]   symbol:   method getRefreshToken()
+[ERROR]   location: variable request of type com.placementos.api.dto.RefreshTokenRequestDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[214,12] cannot find symbol
+[ERROR]   symbol:   method setTotalStudents(long)
+[ERROR]   location: variable dto of type com.placementos.api.dto.DepartmentDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[237,29] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.placementos.api.dto.DepartmentDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[50,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[65,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[78,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[91,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[104,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[124,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[148,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[157,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[172,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/controller/ReportController.java:[181,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.controller.ReportController
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[67,50] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[68,20] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[71,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[85,20] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[86,20] cannot find symbol
+[ERROR]   symbol:   method setRejectionReason(java.lang.String)
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[89,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[106,20] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.placementos.domain.entity.ApplicationStatus)
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[110,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[112,33] cannot find symbol
+[ERROR]   symbol:   method getJob()
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[113,37] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable application of type com.placementos.domain.entity.Application
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[124,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.placementos.service.ApplicationReviewService
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[156,35] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[156,77] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[151,24] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.placementos.api.dto.OfferDTO
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[152,26] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[153,37] cannot find symbol
+[ERROR]   symbol:   method getApplication()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[154,29] cannot find symbol
+[ERROR]   symbol:   method getJob()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[155,33] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[157,36] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[158,32] cannot find symbol
+[ERROR]   symbol:   method getJob()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[159,35] cannot find symbol
+[ERROR]   symbol:   method getJob()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[159,73] cannot find symbol
+[ERROR]   symbol:   method getJob()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[160,27] cannot find symbol
+[ERROR]   symbol:   method getCtc()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[161,34] cannot find symbol
+[ERROR]   symbol:   method getBaseSalary()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[162,29] cannot find symbol
+[ERROR]   symbol:   method getBonus()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[163,33] cannot find symbol
+[ERROR]   symbol:   method getOfferDate()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[164,34] cannot find symbol
+[ERROR]   symbol:   method getExpiryDate()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[165,30] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[166,40] cannot find symbol
+[ERROR]   symbol:   method getOfferLetterS3Url()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[167,33] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/ApplicationReviewService.java:[168,33] cannot find symbol
+[ERROR]   symbol:   method getUpdatedAt()
+[ERROR]   location: variable offer of type com.placementos.domain.entity.Offer
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

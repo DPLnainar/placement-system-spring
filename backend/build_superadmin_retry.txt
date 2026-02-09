@@ -1,0 +1,55 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.placementos:placement-os-backend >----------------
+[INFO] Building Placement OS Backend 2.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ placement-os-backend ---
+[INFO] Deleting C:\Users\ganes\OneDrive\Desktop\Placement spring\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ placement-os-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ placement-os-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 146 source files with javac [debug release 21] to target\classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/CollegeManagementService.java:[54,52] cannot find symbol
+  symbol:   class DuplicateResourceException
+  location: package com.placementos.api.exception
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/CollegeManagementService.java:[99,67] cannot find symbol
+  symbol:   variable COLLEGE_ADMIN
+  location: class com.placementos.domain.entity.enums.UserRole
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  20.580 s
+[INFO] Finished at: 2026-02-01T20:47:54+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project placement-os-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/CollegeManagementService.java:[54,52] cannot find symbol
+[ERROR]   symbol:   class DuplicateResourceException
+[ERROR]   location: package com.placementos.api.exception
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/CollegeManagementService.java:[99,67] cannot find symbol
+[ERROR]   symbol:   variable COLLEGE_ADMIN
+[ERROR]   location: class com.placementos.domain.entity.enums.UserRole
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

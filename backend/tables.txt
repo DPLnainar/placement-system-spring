@@ -1,0 +1,26 @@
+                      List of relations
+ Schema |           Name            | Type  |     Owner      
+--------+---------------------------+-------+----------------
+ public | alumni                    | table | placementadmin
+ public | applications              | table | placementadmin
+ public | audit_logs                | table | placementadmin
+ public | broadcast_messages        | table | placementadmin
+ public | companies                 | table | placementadmin
+ public | departments               | table | placementadmin
+ public | eligibility_appeal        | table | placementadmin
+ public | eligibility_criteria      | table | placementadmin
+ public | file_storage              | table | placementadmin
+ public | job_required_skills       | table | placementadmin
+ public | jobs                      | table | placementadmin
+ public | marksheet_verifications   | table | placementadmin
+ public | offers                    | table | placementadmin
+ public | placements                | table | placementadmin
+ public | refresh_tokens            | table | placementadmin
+ public | student_eligibility       | table | placementadmin
+ public | student_profiles          | table | placementadmin
+ public | system_settings           | table | placementadmin
+ public | tenant_admin_associations | table | placementadmin
+ public | tenants                   | table | placementadmin
+ public | users                     | table | placementadmin
+(21 rows)
+

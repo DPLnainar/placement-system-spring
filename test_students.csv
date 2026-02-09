@@ -1,0 +1,3 @@
+email,rollnumber,firstname,lastname,department,cgpa,graduationyear,phone
+test_student_1@example.com,TEST001,Test,One,CSE,8.5,2025,9999999901
+test_student_2@example.com,TEST002,Test,Two,ECE,9.0,2025,9999999902

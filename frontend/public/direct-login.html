@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement OS - Direct Login Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            width: 400px;
+        }
+        .banner {
+            background: red;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .password-container {
+            position: relative;
+        }
+        input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        .password-input {
+            padding-right: 65px !important;
+        }
+        .show-button {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #2563eb;
+            color: white;
+            border: 2px solid #1d4ed8;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 6px 10px;
+            min-width: 45px;
+        }
+        .show-button:hover {
+            background: #1d4ed8;
+        }
+        .login-button {
+            width: 100%;
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .login-button:hover {
+            background: #1d4ed8;
+        }
+        .error {
+            background: #fee2e2;
+            border: 1px solid #fecaca;
+            color: #dc2626;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .success {
+            background: #d1fae5;
+            border: 1px solid #a7f3d0;
+            color: #065f46;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="banner">
+            🔴 DIRECT LOGIN TEST - BYPASS CACHE ISSUES 🔴
+        </div>
+        
+        <h1 style="text-align: center; margin-bottom: 8px;">Placement OS</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 32px;">Campus Recruitment Platform</p>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" value="superadmin@placement-os.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="password-container">
+                    <input type="password" id="password" value="Test123456!" class="password-input" required>
+                    <button type="button" class="show-button" id="showPassword">SHOW</button>
+                </div>
+            </div>
+            
+            <div id="message"></div>
+            
+            <button type="submit" class="login-button">Login</button>
+        </form>
+        
+        <div style="margin-top: 20px; text-align: center; font-size: 12px; color: #666;">
+            <p>📧 Email: superadmin@placement-os.com</p>
+            <p>🔑 Password: Test123456!</p>
+        </div>
+    </div>
+
+    <script>
+        const showPasswordBtn = document.getElementById('showPassword');
+        const passwordInput = document.getElementById('password');
+        const loginForm = document.getElementById('loginForm');
+        const messageDiv = document.getElementById('message');
+
+        // Password visibility toggle
+        showPasswordBtn.addEventListener('click', function() {
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                showPasswordBtn.textContent = 'HIDE';
+            } else {
+                passwordInput.type = 'password';
+                showPasswordBtn.textContent = 'SHOW';
+            }
+        });
+
+        // Login form submission
+        loginForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            messageDiv.innerHTML = '<div style="color: #2563eb;">🔄 Attempting login...</div>';
+            
+            try {
+                const response = await fetch('http://localhost:4090/api/v1/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-Tenant-ID': 'f47ac10b-58cc-4372-a567-0e02b2c3d479'
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    messageDiv.innerHTML = `
+                        <div class="success">
+                            ✅ LOGIN SUCCESS!<br>
+                            User: ${data.data.user.email}<br>
+                            Role: ${data.data.user.role}<br>
+                            Token: ${data.data.accessToken.substring(0, 50)}...
+                        </div>
+                    `;
+                    
+                    // Store token for future use
+                    localStorage.setItem('authToken', data.data.accessToken);
+                    localStorage.setItem('user_role', data.data.user.role);
+                    
+                    // Redirect to admin dashboard after 2 seconds
+                    setTimeout(() => {
+                        window.location.href = 'http://localhost:4091/admin-dashboard';
+                    }, 2000);
+                    
+                } else {
+                    messageDiv.innerHTML = `<div class="error">❌ Login failed: ${data.message}</div>`;
+                }
+            } catch (error) {
+                messageDiv.innerHTML = `<div class="error">❌ Network error: ${error.message}</div>`;
+            }
+        });
+    </script>
+</body>
+</html>

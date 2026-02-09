@@ -1,0 +1,118 @@
+spring:
+  application:
+    name: placement-os-backend
+  profiles:
+    active: dev
+  # autoconfigure:
+  #   exclude:
+  #     - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+  
+  liquibase:
+    enabled: false
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+      enabled: true
+      resolve-lazily: true
+
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/placement_os
+    username: placementadmin
+    password: SecurePass123!
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          batch_size: 10
+          fetch_size: 50
+        order_inserts: true
+        order_updates: true
+    show-sql: false
+    open-in-view: false
+    defer-datasource-initialization: true
+
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    timeout: 60000
+    jedis:
+      pool:
+        max-active: 8
+        max-idle: 8
+        min-idle: 0
+
+  # Mail disabled for now - requires SMTP_USER and SMTP_PASSWORD env vars
+  # mail:
+  #   host: smtp.gmail.com
+  #   port: 587
+  #   username: ${SMTP_USER}
+  #   password: ${SMTP_PASSWORD}
+  #   properties:
+  #     mail:
+  #       smtp:
+  #         auth: true
+  #         starttls:
+  #           enable: true
+  #           required: true
+
+jwt:
+  secret: ${JWT_SECRET:min-32-chars-long-secret-key-for-secure-signing}
+  access-token-expiration: 3600000  # 1 hour (milliseconds)
+  refresh-token-expiration: 604800000  # 7 days (milliseconds)
+
+server:
+  port: 4090
+  compression:
+    enabled: true
+    min-response-size: 1024
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+
+logging:
+  level:
+    root: INFO
+    com.placementos: DEBUG
+    org.springframework.security: DEBUG
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+
+# MinIO Configuration (S3-Compatible Object Storage)
+# AWS S3 Configuration (Standard SDK v2)
+cloud:
+  aws:
+    credentials:
+      access-key: ${AWS_ACCESS_KEY_ID:minioadmin}
+      secret-key: ${AWS_SECRET_ACCESS_KEY:minioadmin123}
+    s3:
+      bucket-name: ${S3_BUCKET_NAME:placement-os-files}
+      endpoint: ${S3_ENDPOINT:http://127.0.0.1:9000} # Empty for Prod AWS
+    region:
+      static: ${AWS_REGION:us-east-1}
+
+# Reactive Resume Integration
+reactive-resume:
+  jwt-secret: ${REACTIVE_RESUME_SECRET:change_me_to_a_secure_random_string_for_production}
+  public-url: ${REACTIVE_RESUME_URL:http://localhost:3000}
+  internal-url: ${REACTIVE_RESUME_INTERNAL_URL:http://localhost:3100}
+
+

@@ -1,0 +1,129 @@
+﻿
+> 
+build.log:16:[ERROR] 
+COMPILATION ERROR : 
+  
+build.log:17:[INFO] -
+---------------------
+---------------------
+------------------
+> 
+build.log:18:[ERROR] 
+/C:/Users/ganes/OneDr
+ive/Desktop/Placement
+ spring/backend/src/m
+ain/java/com/placemen
+tos/api/controller/St
+udentProfileControlle
+r.java:[44,25] 
+cannot find symbol
+  build.log:19:  
+symbol:   method hasR
+ole(java.lang.String)
+  build.log:20:  
+location: class com.p
+lacementos.core.secur
+ity.SecurityUtil
+  
+build.log:21:[INFO] 
+1 error
+  
+build.log:22:[INFO] -
+---------------------
+---------------------
+------------------
+  
+build.log:23:[INFO] -
+---------------------
+---------------------
+---------------------
+--------
+  
+build.log:24:[INFO] 
+BUILD FAILURE
+  
+build.log:25:[INFO] -
+---------------------
+---------------------
+---------------------
+--------
+  
+build.log:26:[INFO] 
+Total time:  23.497 s
+  
+build.log:27:[INFO] 
+Finished at: 2026-02-
+08T20:31:55+05:30
+  
+build.log:28:[INFO] -
+---------------------
+---------------------
+---------------------
+--------
+> 
+build.log:29:[ERROR] 
+Failed to execute 
+goal org.apache.maven
+.plugins:maven-compil
+er-plugin:3.11.0:comp
+ile 
+(default-compile) on 
+project placement-os-
+backend: Compilation 
+failure
+> 
+build.log:30:[ERROR] 
+/C:/Users/ganes/OneDr
+ive/Desktop/Placement
+ spring/backend/src/m
+ain/java/com/placemen
+tos/api/controller/St
+udentProfileControlle
+r.java:[44,25] 
+cannot find symbol
+> 
+build.log:31:[ERROR] 
+  symbol:   method ha
+sRole(java.lang.Strin
+g)
+> 
+build.log:32:[ERROR] 
+  location: class com
+.placementos.core.sec
+urity.SecurityUtil
+> 
+build.log:33:[ERROR] 
+> 
+build.log:34:[ERROR] 
+-> [Help 1]
+> 
+build.log:35:[ERROR] 
+> 
+build.log:36:[ERROR] 
+To see the full 
+stack trace of the 
+errors, re-run Maven 
+with the -e switch.
+> 
+build.log:37:[ERROR] 
+Re-run Maven using 
+the -X switch to 
+enable full debug 
+logging.
+> 
+build.log:38:[ERROR] 
+> 
+build.log:39:[ERROR] 
+For more information 
+about the errors and 
+possible solutions, 
+please read the 
+following articles:
+> 
+build.log:40:[ERROR] 
+[Help 1] http://cwiki
+.apache.org/confluenc
+e/display/MAVEN/MojoF
+ailureException
+
+

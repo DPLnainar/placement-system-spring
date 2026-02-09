@@ -1,0 +1,125 @@
+﻿Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.1)
+
+22:27:23.574 [main] INFO  c.placementos.PlacementOsApplication - Starting PlacementOsApplication using Java 21.0.9 with PID 11328 (C:\Users\ganes\OneDrive\Desktop\Placement spring\backend\target\placement-os-backend-2.1.1.jar started by ganes in C:\Users\ganes\OneDrive\Desktop\Placement spring\backend)
+22:27:23.578 [main] DEBUG c.placementos.PlacementOsApplication - Running with Spring Boot v3.2.1, Spring v6.1.2
+22:27:23.579 [main] INFO  c.placementos.PlacementOsApplication - The following 1 profile is active: "dev"
+22:27:29.180 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+22:27:29.183 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+22:27:29.885 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 683 ms. Found 18 JPA repository interfaces.
+22:27:29.927 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+22:27:29.929 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+22:27:30.003 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.ApplicationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.005 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.CompanyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.005 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.DepartmentRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.005 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.EligibilityAppealRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.006 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.EligibilityCriteriaRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.006 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.FileStorageRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.006 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.JobRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.006 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.ModeratorInvitationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.007 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.OfferRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.008 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.PasswordResetTokenRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.009 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.PlacementRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.011 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.RefreshTokenRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.012 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.StudentEligibilityRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.012 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.StudentProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.012 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.SystemSettingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.012 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.TenantAdminAssociationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.012 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.TenantRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.014 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.placementos.domain.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+22:27:30.014 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 57 ms. Found 0 Redis repository interfaces.
+22:27:34.311 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 4090 (http)
+22:27:34.335 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+22:27:34.337 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+22:27:34.414 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+22:27:34.416 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 10341 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+22:27:35.683 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+22:27:35.853 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+22:27:35.999 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+22:27:36.554 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+22:27:36.612 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+22:27:37.542 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5b657342
+22:27:37.545 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+22:27:37.820 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+22:27:41.676 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+22:27:42.989 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+22:27:44.194 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+22:27:50.982 [main] INFO  c.p.core.config.MinioConfig - MinIO client initialized successfully - Endpoint: http://127.0.0.1:9000
+22:27:59.223 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+22:27:59.536 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@43fb1f3c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@639c66cd, org.springframework.security.web.context.SecurityContextHolderFilter@76b7ce27, org.springframework.security.web.header.HeaderWriterFilter@5f9d3999, org.springframework.web.filter.CorsFilter@43a02211, org.springframework.security.web.authentication.logout.LogoutFilter@ab410ec, com.placementos.core.multitenant.TenantContextFilter@e8d2805, com.placementos.security.JwtAuthenticationFilter@1514c417, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@68661b94, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@31288ffc, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@153e6276, org.springframework.security.web.session.SessionManagementFilter@5ed3696c, org.springframework.security.web.access.ExceptionTranslationFilter@773ebb6d, org.springframework.security.web.access.intercept.AuthorizationFilter@73539633]
+22:28:02.032 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 4090 (http) with context path ''
+22:28:02.059 [main] INFO  c.placementos.PlacementOsApplication - Started PlacementOsApplication in 40.148 seconds (process running for 42.535)
+22:28:07.209 [main] INFO  c.placementos.config.DataInitializer - ≡ƒÜÇ≡ƒÜÇ≡ƒÜÇ MIGRATION FIX V3 RUNNING ≡ƒÜÇ≡ƒÜÇ≡ƒÜÇ
+22:28:07.209 [main] INFO  c.placementos.config.DataInitializer - Initializing default data...
+22:28:07.708 [main] INFO  c.placementos.config.DataInitializer - Γ£à Primary Tenant ID resolved to: 6796f129-e1fe-4176-bbc5-aca81c06b594
+22:28:07.708 [main] INFO  c.placementos.config.DataInitializer - ≡ƒöì LISTING ALL TENANTS IN DB:
+22:28:07.815 [main] INFO  c.placementos.config.DataInitializer -    Γ₧í∩╕Å Tenant: ID=6796f129-e1fe-4176-bbc5-aca81c06b594, Name=Placement OS Primary
+22:28:08.073 [main] WARN  c.placementos.config.DataInitializer - ΓÜá∩╕Å Superadmin user has a Tenant ID: 6796f129-e1fe-4176-bbc5-aca81c06b594. Decoupling to NULL...
+22:28:09.608 [main] INFO  c.placementos.config.DataInitializer - Γ£à Updated superadmin user details (Tenant/Role).
+22:28:09.619 [main] INFO  c.placementos.config.DataInitializer - Γ£à Test User 'admin@testcollege.edu' already has correct Tenant ID.
+22:28:09.707 [main] INFO  c.placementos.config.DataInitializer - ≡ƒöì SCANNING ALL 4 USERS FOR GHOST TENANT ID: f47ac10b-58cc-4372-a567-0e02b2c3d479
+22:28:09.708 [main] INFO  c.placementos.config.DataInitializer - OK User: admin@testcollege.edu | Tenant: 6796f129-e1fe-4176-bbc5-aca81c06b594
+22:28:09.708 [main] INFO  c.placementos.config.DataInitializer - OK User: moderator@testcollege.edu | Tenant: 6796f129-e1fe-4176-bbc5-aca81c06b594
+22:28:09.708 [main] INFO  c.placementos.config.DataInitializer - OK User: student@testcollege.edu | Tenant: 6796f129-e1fe-4176-bbc5-aca81c06b594
+22:28:09.708 [main] WARN  c.placementos.config.DataInitializer - ≡ƒÜ¿ FOUND INVALID USER: superadmin@placement-os.com (ID: f39026d7-bd40-486d-ad02-a1b25ceb99c8) with TenantID: null. MIGRATING TO: 6796f129-e1fe-4176-bbc5-aca81c06b594
+22:28:09.798 [main] INFO  c.placementos.config.DataInitializer - Γ£à FIXED User: superadmin@placement-os.com
+22:28:09.798 [main] INFO  c.placementos.config.DataInitializer - Data initialization completed.
+22:28:09.799 [main] INFO  c.p.config.StudentDataFixRunner - ≡ƒÜÇ Starting StudentDataFixRunner...
+22:28:09.935 [main] WARN  c.p.config.StudentDataFixRunner - ΓÜá∩╕Å CS Department not found. Cannot fix student profiles.
+22:28:09.938 [main] INFO  c.p.config.SchemaVerificationRunner - ========================================
+22:28:09.938 [main] INFO  c.p.config.SchemaVerificationRunner - Database Schema Verification
+22:28:09.938 [main] INFO  c.p.config.SchemaVerificationRunner - ========================================
+22:28:09.938 [main] INFO  c.p.config.SchemaVerificationRunner - Checking departments table schema...
+22:28:10.683 [main] INFO  c.p.config.SchemaVerificationRunner - Departments table columns:
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - is_active (boolean) NOT NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - created_at (timestamp without time zone) NOT NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - updated_at (timestamp without time zone) NOT NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - head_of_department_id (uuid) NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - id (uuid) NOT NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - tenant_id (uuid) NOT NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - building_location (character varying) NULL
+22:28:10.684 [main] INFO  c.p.config.SchemaVerificationRunner -   - code (character varying) NOT NULL
+22:28:10.685 [main] INFO  c.p.config.SchemaVerificationRunner -   - description (character varying) NULL
+22:28:10.685 [main] INFO  c.p.config.SchemaVerificationRunner -   - name (character varying) NOT NULL
+22:28:10.685 [main] INFO  c.p.config.SchemaVerificationRunner - 
+Checking users.department_id...
+22:28:10.828 [main] ERROR c.p.config.SchemaVerificationRunner - Error during schema verification: Incorrect result size: expected 1, actual 0
+org.springframework.dao.EmptyResultDataAccessException: Incorrect result size: expected 1, actual 0
+	at org.springframework.dao.support.DataAccessUtils.nullableSingleResult(DataAccessUtils.java:190)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:520)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:513)
+	at com.placementos.config.SchemaVerificationRunner.run(SchemaVerificationRunner.java:53)
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:798)
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:83)
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60)
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:88)
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:806)
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:797)
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:782)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:782)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:341)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1358)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1347)
+	at com.placementos.PlacementOsApplication.main(PlacementOsApplication.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53)
+	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58)
+22:28:10.833 [main] INFO  c.p.c.DepartmentIdMigrationRunner - Department ID migration is disabled. Skipping...

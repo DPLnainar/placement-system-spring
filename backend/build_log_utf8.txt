@@ -1,0 +1,142 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.placementos:placement-os-backend >----------------
+[INFO] Building Placement OS Backend 2.1.1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ placement-os-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ placement-os-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 172 source files with javac [debug release 21] to target\classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[61,93] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[85,92] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[96,44] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[107,98] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[119,50] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[153,69] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[232,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[258,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[302,63] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[383,63] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[495,75] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ReportServiceImpl.java:[71,47] cannot find symbol
+  symbol:   method getStudentProfile()
+  location: class com.placementos.domain.entity.User
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[40,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[132,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[136,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[226,48] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[159,61] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[173,74] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserCreateRequestDTO.java:[151,33] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserCreateRequestDTO.java:[171,86] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserUpdateRequestDTO.java:[135,33] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserUpdateRequestDTO.java:[145,108] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[104,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[312,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[316,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[820,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[125,99] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[400,65] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[408,56] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[477,69] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[508,99] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/UserServiceImpl.java:[98,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/UserServiceImpl.java:[165,95] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[245,37] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ModeratorInvitationServiceImpl.java:[53,74] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/ModeratorInviteRequestDTO.java:[19,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/ModeratorInviteRequestDTO.java:[23,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ApplicationServiceImpl.java:[265,36] cannot find symbol
+  symbol:   variable LocalDateTime
+  location: class com.placementos.service.impl.ApplicationServiceImpl
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ApplicationServiceImpl.java:[279,47] cannot find symbol
+  symbol:   method getTitle()
+  location: class com.placementos.domain.entity.Job
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentImportServiceImpl.java:[240,77] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentImportServiceImpl.java:[242,62] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/service/SecurityContextService.java:[91,61] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/service/SecurityContextService.java:[184,93] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[94,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[103,65] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[108,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[116,95] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[121,96] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[INFO] 48 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  21.822 s
+[INFO] Finished at: 2026-02-08T14:14:17+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project placement-os-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[61,93] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[85,92] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[96,44] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/DepartmentController.java:[107,98] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[119,50] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[153,69] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[232,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[258,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[302,63] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[383,63] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/JobServiceImpl.java:[495,75] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ReportServiceImpl.java:[71,47] cannot find symbol
+[ERROR]   symbol:   method getStudentProfile()
+[ERROR]   location: class com.placementos.domain.entity.User
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[40,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[132,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[136,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserDTO.java:[226,48] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[159,61] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/AdminService.java:[173,74] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserCreateRequestDTO.java:[151,33] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserCreateRequestDTO.java:[171,86] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserUpdateRequestDTO.java:[135,33] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/UserUpdateRequestDTO.java:[145,108] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[104,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[312,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[316,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/StudentProfileDTO.java:[820,66] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[125,99] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[400,65] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[408,56] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[477,69] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentProfileServiceImpl.java:[508,99] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/UserServiceImpl.java:[98,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/UserServiceImpl.java:[165,95] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/DepartmentServiceImpl.java:[245,37] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ModeratorInvitationServiceImpl.java:[53,74] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/ModeratorInviteRequestDTO.java:[19,16] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/dto/ModeratorInviteRequestDTO.java:[23,29] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ApplicationServiceImpl.java:[265,36] cannot find symbol
+[ERROR]   symbol:   variable LocalDateTime
+[ERROR]   location: class com.placementos.service.impl.ApplicationServiceImpl
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/ApplicationServiceImpl.java:[279,47] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: class com.placementos.domain.entity.Job
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentImportServiceImpl.java:[240,77] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/service/impl/StudentImportServiceImpl.java:[242,62] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/service/SecurityContextService.java:[91,61] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/security/service/SecurityContextService.java:[184,93] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[94,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[103,65] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[108,90] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[116,95] incompatible types: java.lang.Long cannot be converted to java.util.UUID
+[ERROR] /C:/Users/ganes/OneDrive/Desktop/Placement spring/backend/src/main/java/com/placementos/api/controller/StudentProfileController.java:[121,96] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

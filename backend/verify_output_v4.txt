@@ -1,0 +1,5 @@
+﻿Login successful.
+Job created with ID: 932a1d61-5361-4840-9f25-1ac7880101db
+Job Eligible Grad Year: 2025
+Error: The remote server returned an error: (422).
+Response Body: {"timestamp":"2026-02-09T10:14:28.6154154","status":422,"message":"Validation failed","errorCode":"VALIDATION_ERROR","path":"/api/v1/jobs/calculate-eligible","errorDetails":{"validationErrors":{"role":"Job role is required"}}}
